@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YosefTST | محفظة رقمية فاخرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600;700&family=Tajawal:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <img class="brand-logo" src="assets/media/yoseftst-logo.svg" alt="شعار YosefTST" />
+        <span class="brand-name">YosefTST</span>
+        <img class="flag" src="assets/media/libya-flag.svg" alt="علم ليبيا" />
+        <img class="brand-avatar" src="assets/media/profile-official.jpg" alt="الهوية الرسمية" onerror="this.style.display='none';" />
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">نبذة</a>
+        <a href="articles.html">مقالات</a>
+        <a href="projects.html">مشاريع</a>
+        <a href="tech.html">المختبر</a>
+        <a href="library.html">المكتبة</a>
+        <a href="ai-news.html">أخبار تقنية</a>
+        <a href="cs50.html">كورس CS50</a>
+        <a href="mawaeidna.html">مواعيدنا</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+      <a class="button button-primary button-small button-glow interactive" href="#contact" data-interactive data-feedback="الانتقال إلى التواصل">
+        استشارة عاجلة
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-content reveal">
+          <span class="eyebrow">YosefTST • هندسة تجارب رقمية فاخرة</span>
+          <h1>مبرمج وخبير ذكاء اصطناعي وتكنولوجيا معلومات من عين زارة، أصنع منصات تفاعلية تخطف الأنظار.</h1>
+          <p>
+            أدمج الهوية البصرية الراقية مع البنية التقنية الصلبة لبناء مواقع وتطبيقات
+            متطورة، مع رؤية واضحة لإدخال التكنولوجيا والذكاء الاصطناعي إلى ليبيا.
+          </p>
+          <div class="cta">
+            <button class="button button-primary interactive" data-modal-open="about" data-interactive data-feedback="تم تفعيل نبذة YosefTST الفاخرة">
+              نبذة عني
+            </button>
+            <a class="button button-secondary interactive" href="tech.html" data-interactive data-feedback="جار عرض المختبر التقني">
+              عرض المختبر التقني
+            </a>
+            <a class="button button-ghost interactive" href="#contact" data-interactive data-feedback="جاهز لحجز جلسة فاخرة">
+              احجز جلسة
+            </a>
+          </div>
+          <div class="interaction-feedback" id="interaction-feedback">تجربة تفاعلية فاخرة جاهزة الآن</div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <span>+12</span>
+              <small>مشروع متميز</small>
+            </div>
+            <div class="metric">
+              <span>98%</span>
+              <small>رضا العملاء</small>
+            </div>
+            <div class="metric">
+              <span>1.4s</span>
+              <small>زمن تحميل مثالي</small>
+            </div>
+            <div class="metric">
+              <span>طرابلس</span>
+              <small>عين زارة • ليبيا <img class="flag" src="assets/media/libya-flag.svg" alt="علم ليبيا" /></small>
+            </div>
+          </div>
+          <div class="brand-badge">
+            <span>YosefTST • تقنية فاخرة لليبيا</span>
+            <small>إدخال الذكاء الاصطناعي والبنى المتطورة إلى طرابلس وعين زارة بخبرات حقيقية.</small>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <img
+            class="hero-photo"
+            src="assets/media/profile-official.jpg"
+            alt="الصورة الرسمية لـ YosefTST"
+            loading="lazy"
+            onerror="this.src='assets/media/tech-libya.svg';"
+          />
+          <div class="mini-card">
+            <span>موقع: طرابلس - عين زارة</span>
+            <strong class="highlight">مبرمج وخبير ذكاء اصطناعي</strong>
+          </div>
+          <div class="mini-card">
+            <span>داخل بيئة كمبيوتر</span>
+            <strong class="highlight">استوديو عمل متطور</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="reveal" id="studio">
+        <div class="section-title">
+          <h2>استوديو عين زارة • داخل الكمبيوتر</h2>
+          <p>أجواء عمل رقمية داخلية تحاكي مختبرًا بصريًا متطورًا لإدخال التكنولوجيا إلى ليبيا.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1483478550801-ceba5fe50e8e?auto=format&fit=crop&w=1200&q=80"
+              alt="استوديو عمل رقمي"
+              loading="lazy"
+              data-visual="https://images.unsplash.com/photo-1483478550801-ceba5fe50e8e?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="استوديو رقمي من الداخل"
+              data-visual-desc="بيئة عمل داخل الكمبيوتر من عين زارة تجمع بين الشاشات والأدوات التحليلية لبناء منتجات فاخرة."
+            />
+            <h3>مسرح الشاشات</h3>
+            <p>تجهيزات كاملة لتصميم وتطوير التجارب الرقمية بشكل لحظي.</p>
+          </article>
+          <article class="card reveal">
+            <img
+              class="card-media"
+              src="assets/media/tech-libya.svg"
+              alt="رموز تكنولوجيا وعلم ليبيا"
+              data-visual="assets/media/tech-libya.svg"
+              data-visual-title="إدخال التكنولوجيا إلى ليبيا"
+              data-visual-desc="رموز تكنولوجية مع علم ليبيا باسم YosefTST تعكس رحلة إدخال التقنية المتطورة إلى طرابلس وعين زارة."
+            />
+            <h3>هوية محلية تقنية</h3>
+            <p>مزج الرموز التقنية بعلم ليبيا لإبراز الطابع المحلي الفاخر.</p>
+          </article>
+          <article class="card reveal">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1581091012184-5c1bfdae4c45?auto=format&fit=crop&w=1200&q=80"
+              alt="ذكاء اصطناعي بصري"
+              loading="lazy"
+              data-visual="https://images.unsplash.com/photo-1581091012184-5c1bfdae4c45?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="بوابة AI"
+              data-visual-desc="عالم بصري غني بالبيانات والخوارزميات يجعل الزائر يعيش تجربة الذكاء الاصطناعي لحظيًا."
+            />
+            <h3>بوابة AI</h3>
+            <p>عند الدخول للصور تنتقل إلى طبقات معلومات ممتدة داخل عالم بصري آخر.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="reveal" id="libya-future">
+        <div class="section-title">
+          <h2>ليبيا والتطور التقني</h2>
+          <p>خارطة عملية لجعل ليبيا تواكب التكنولوجيا الحديثة بخطوات تنفيذية.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <h3>البنية الرقمية</h3>
+            <p>تسريع التحول عبر بنية سحابية موزعة، CDN محلي، ومراقبة أداء لحظية.</p>
+            <ul class="list">
+              <li>مراكز بيانات مترابطة</li>
+              <li>Edge Caching للمحتوى المحلي</li>
+              <li>مؤشرات أداء لحظية</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>إدماج الذكاء الاصطناعي</h3>
+            <p>توصيات ذكية، بحث دلالي، وأتمتة تشغيلية AIOps تخدم المستخدمين في ليبيا.</p>
+            <ul class="list">
+              <li>LLM + Vector Index</li>
+              <li>تحليلات سلوك المستخدم</li>
+              <li>تنبيهات استباقية</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>تمكين المواهب</h3>
+            <p>تدريب CS50 مطوّر، إرشاد فرق التطوير، ونظم تصميم عربية جاهزة.</p>
+            <ul class="list">
+              <li>ورش CS50 تطبيقية</li>
+              <li>UI Kits عربية</li>
+              <li>معايير أمان وجودة</li>
+            </ul>
+          </article>
+          <article class="card reveal touch-card">
+            <img
+              class="card-media"
+              src="assets/media/tech-libya.svg"
+              alt="إدخال التكنولوجيا إلى ليبيا"
+              data-visual="assets/media/tech-libya.svg"
+              data-visual-title="إدخال التكنولوجيا إلى ليبيا"
+              data-visual-desc="رموز تقنية مع علم ليبيا تبرز رحلة التحول الرقمي."
+            />
+            <h3>هوية وطنية</h3>
+            <p>علامة YosefTST مع علم ليبيا تؤكد أن التطور التقني محلي الهوية وعالمي المستوى.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="reveal">
+        <div class="section-title">
+          <h2>نبذة فاخرة</h2>
+          <p>
+            أقدّم تجربة متكاملة تبدأ من بناء الهوية وتنتهي بإطلاق المنتج مع تفاصيل
+            تقنية متقنة ومؤشرات أداء واضحة.
+          </p>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <img class="card-media" src="assets/media/profile-silhouette.svg" alt="صورة شخصية تجريدية" />
+            <h3>هوية YosefTST</h3>
+            <p>
+              استوديو رقمي متخصص في المشاريع التي تتطلب لمسة فاخرة، من الفكرة إلى
+              الواجهة النهائية.
+            </p>
+          </article>
+          <article class="card reveal">
+            <h3>تجربة مخصصة</h3>
+            <p>
+              أعمل على تحليل الجمهور ومسار الاستخدام لصياغة رحلة مقنعة ترفع الثقة
+              وتزيد التفاعل والاحتفاظ.
+            </p>
+          </article>
+          <article class="card reveal">
+            <h3>قيمة واضحة</h3>
+            <p>
+              كل قرار تصميمي مدعوم ببيانات ومعايير أداء، لضمان تجربة قوية وسهلة
+              التوسع مستقبلا.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="news" class="reveal">
+        <div class="section-title">
+          <h2>مستجدات تقنية</h2>
+          <p>صور واقعية مع عناوين تقنية قوية تنقلك لصفحة الخبر والتفاصيل.</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1581091012184-5c1bfdae4c45?auto=format&fit=crop&w=1200&q=80"
+              alt="مختبر ذكاء اصطناعي"
+              loading="lazy"
+            />
+            <div class="news-body">
+              <h3><a href="ai-news.html">ثورة الذكاء الاصطناعي في ليبيا</a></h3>
+              <p>كيف سيُدخل YosefTST حلول AI إلى طرابلس وعين زارة بخطوات عملية.</p>
+            </div>
+          </article>
+          <article class="news-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1200&q=80"
+              alt="بنية سحابية"
+              loading="lazy"
+            />
+            <div class="news-body">
+              <h3><a href="cloud-news.html">بنية سحابية جاهزة للتوسع</a></h3>
+              <p>تصميم حاويات وتوزيع حِمل يضمن استمرارية الخدمات في ليبيا.</p>
+            </div>
+          </article>
+          <article class="news-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+              alt="تجربة استخدام فاخرة"
+              loading="lazy"
+            />
+            <div class="news-body">
+              <h3><a href="ux-news.html">واجهات فاخرة بلمسة محلية</a></h3>
+              <p>بناء تصميمات تحترم الثقافة الليبية مع أداء عالمي.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="spotlights" class="reveal">
+        <div class="section-title">
+          <h2>لقطات تفاعلية</h2>
+          <p>كل صورة تقودك لتفاصيل خاصة عن التكنولوجيا والتطور والذكاء الاصطناعي.</p>
+        </div>
+        <div class="spotlight-grid">
+          <article class="spotlight-card reveal">
+            <a
+              href="ai-news.html"
+              aria-label="خبر الذكاء الاصطناعي"
+              data-visual="https://images.unsplash.com/photo-1581091012184-5c1bfdae4c45?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="ثورة AI الميدانية"
+              data-visual-desc="مشهد مختبر AI مع بيانات متحركة يوضح كيف ندخل الذكاء الاصطناعي إلى المشاريع الليبية."
+            >
+              <img
+                src="https://images.unsplash.com/photo-1581091012184-5c1bfdae4c45?auto=format&fit=crop&w=1200&q=80"
+                alt="مختبر ذكاء اصطناعي"
+                loading="lazy"
+              />
+              <div class="spotlight-overlay">
+                <div>
+                  <h3>ذكاء اصطناعي ميداني</h3>
+                  <a href="ai-news.html">اقرأ التفاصيل</a>
+                </div>
+              </div>
+            </a>
+          </article>
+          <article class="spotlight-card reveal">
+            <a
+              href="cloud-news.html"
+              aria-label="خبر البنية السحابية"
+              data-visual="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="بنية سحابية ديناميكية"
+              data-visual-desc="توزيع حِمل ومراقبة فورية لتمكين الخدمات الرقمية في طرابلس وعين زارة."
+            >
+              <img
+                src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80"
+                alt="بنية سحابية"
+                loading="lazy"
+              />
+              <div class="spotlight-overlay">
+                <div>
+                  <h3>بنية سحابية جاهزة</h3>
+                  <a href="cloud-news.html">اقرأ التفاصيل</a>
+                </div>
+              </div>
+            </a>
+          </article>
+          <article class="spotlight-card reveal">
+            <a
+              href="ux-news.html"
+              aria-label="خبر تجربة المستخدم"
+              data-visual="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="واجهات فاخرة"
+              data-visual-desc="مكتبة UI مصقولة، حركة محسوبة، وتوطين كامل لجمهور ليبيا."
+            >
+              <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+                alt="تجربة مستخدم"
+                loading="lazy"
+              />
+              <div class="spotlight-overlay">
+                <div>
+                  <h3>واجهات فاخرة</h3>
+                  <a href="ux-news.html">اقرأ التفاصيل</a>
+                </div>
+              </div>
+            </a>
+          </article>
+          <article class="spotlight-card reveal">
+            <a
+              href="cs50.html"
+              aria-label="كورس CS50"
+              data-visual="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="كورس CS50 متقدم"
+              data-visual-desc="رحلة تعليمية من CS50 إلى مشاريع حقيقية مع دمج الذكاء الاصطناعي."
+            >
+              <img
+                src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1200&q=80"
+                alt="تعلم برمجة"
+                loading="lazy"
+              />
+              <div class="spotlight-overlay">
+                <div>
+                  <h3>كورس CS50</h3>
+                  <a href="cs50.html">عرض الدورة</a>
+                </div>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="reveal">
+        <div class="section-title">
+          <h2>مهارات وخبرات تقنية</h2>
+          <p>بناء منظومات رقمية متكاملة تجمع بين الإبداع الهندسي والتميز التقني.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <img class="card-media" src="assets/media/ux-flow.svg" alt="تدفق تجربة المستخدم" />
+            <h3>رحلة UX متقدمة</h3>
+            <ul>
+              <li>خرائط تدفق دقيقة للمستخدم</li>
+              <li>تصميم تفاعلي مبني على البيانات</li>
+              <li>نظم تصميم موحدة عبر المنصة</li>
+              <li>اختبارات قابلية استخدام مستمرة</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <img class="card-media" src="assets/media/tech-stack.svg" alt="طبقات التقنية" />
+            <h3>هندسة الواجهات</h3>
+            <ul>
+              <li>واجهات عالية الأداء وسريعة</li>
+              <li>بنية مكونات قابلة لإعادة الاستخدام</li>
+              <li>تجارب متجاوبة لكل الشاشات</li>
+              <li>تحسينات Core Web Vitals</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <img class="card-media" src="assets/media/cloud-ops.svg" alt="تشغيل سحابي" />
+            <h3>عمليات وتشغيل</h3>
+            <ul>
+              <li>دمج مستمر ومراقبة فورية</li>
+              <li>أمان وتحسين زمن الاستجابة</li>
+              <li>تهيئة جاهزية التوسع</li>
+              <li>مراقبة سجل الأخطاء والتحذيرات</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="tech" class="reveal">
+        <div class="section-title">
+          <h2>مختبر التقنية الفاخر</h2>
+          <p>نظرة سريعة على الأدوات والمنهجيات التي تجعل التجربة أكثر قوة وتأثيرا.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <strong>Design System</strong>
+            <span>مكتبة مكونات متكاملة مع توثيق حي.</span>
+          </div>
+          <div class="stat-card">
+            <strong>Performance Lab</strong>
+            <span>اختبارات سرعة وتحسينات UX لحظية.</span>
+          </div>
+          <div class="stat-card">
+            <strong>Analytics Pulse</strong>
+            <span>تحليلات سلوكية تقيس التفاعل بدقة.</span>
+          </div>
+        </div>
+        <div class="cta" style="margin-top: 24px;">
+          <a class="button button-primary interactive" href="tech.html" data-interactive data-feedback="فتح التقارير التقنية المتقدمة">
+            اكتشف التفاصيل التقنية
+          </a>
+          <a class="button button-ghost interactive" href="info.html" data-interactive data-feedback="الانتقال لصفحة المعلومات التقنية">
+            معلومات تقنية عميقة
+          </a>
+          <a class="button button-secondary interactive" href="mawaeidna.html" data-interactive data-feedback="عرض مواعيد YosefTST">
+            مواعيدنا الرسمية
+          </a>
+        </div>
+      </section>
+
+      <section id="it-photos" class="reveal">
+        <div class="section-title">
+          <h2>صور تكنولوجيا المعلومات</h2>
+          <p>لقطات حقيقية لمختبرات التقنية والبنية الرقمية التي تلهم التجربة.</p>
+        </div>
+        <div class="photo-grid">
+          <article class="photo-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+              alt="دوائر إلكترونية متقدمة"
+              loading="lazy"
+            />
+            <div class="photo-content">
+              <h3>بنية دوائر ذكية</h3>
+              <p>تصميم عميق للطبقات يضمن سرعة واستقرار المنصة.</p>
+            </div>
+          </article>
+          <article class="photo-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1200&q=80"
+              alt="كتابة شيفرة برمجية"
+              loading="lazy"
+            />
+            <div class="photo-content">
+              <h3>شيفرة نظيفة</h3>
+              <p>هندسة برمجية منظمة ترفع جودة المنتج وتسرّع التطوير.</p>
+            </div>
+          </article>
+          <article class="photo-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80"
+              alt="خوادم وبنية سحابية"
+              loading="lazy"
+            />
+            <div class="photo-content">
+              <h3>سحابة متينة</h3>
+              <p>تشغيل مرن مع مراقبة أداء مستمرة لضمان توافر الخدمة.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="reveal">
+        <div class="section-title">
+          <h2>معرض التجارب</h2>
+          <p>صور واجهات ومخططات تعكس الطابع الفخم والاهتمام بالتفاصيل.</p>
+        </div>
+        <div class="gallery">
+          <div class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+              alt="لوحة تجربة غنية"
+              loading="lazy"
+              data-visual="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="لوحة بيانات حيّة"
+              data-visual-desc="مشهد واجهة غنية بالبيانات والإضاءات يفتح لك عالمًا بصريًا مخصصًا."
+            />
+            <h3>لوحة تفاعل متقدمة</h3>
+            <p>واجهة تبرز البيانات وأولويات المستخدم بشكل أنيق.</p>
+          </div>
+          <div class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1200&q=80"
+              alt="مسار تفاعل المستخدم"
+              loading="lazy"
+              data-visual="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="مسار UX تفاعلي"
+              data-visual-desc="تدفقات معززة بصريًا توضح الخطوات الدقيقة لتفاعل المستخدم."
+            />
+            <h3>تجربة مرتبة</h3>
+            <p>تدفقات مبسطة تساعد المستخدم على اتخاذ القرار بسرعة.</p>
+          </div>
+          <div class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80"
+              alt="طبقات تقنية متدرجة"
+              loading="lazy"
+              data-visual="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="طبقات تقنية متدرجة"
+              data-visual-desc="طبقات تقنية متداخلة تبرز عمق البنية وقابليتها للتوسع."
+            />
+            <h3>طبقات تقنية منظمة</h3>
+            <p>هيكلية واضحة تضمن استقرار المنتج وسهولة تطويره.</p>
+          </div>
+          <div class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80"
+              alt="نواة ذكاء اصطناعي"
+              loading="lazy"
+              data-visual="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="نواة ذكاء اصطناعي"
+              data-visual-desc="نظام توصيات وتنبؤات بصري يأخذك لعالم AI داخل الواجهة."
+            />
+            <h3>نواة ذكاء اصطناعي</h3>
+            <p>تحليلات تنبؤية وخوارزميات توصية تزيد التفاعل.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="reveal">
+        <div class="section-title">
+          <h2>خدمات YosefTST</h2>
+          <p>استشارات، تصميم، وتطوير متكامل مع تدريب على الذكاء الاصطناعي وCS50.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <h3>استشارات تقنية فاخرة</h3>
+            <p>خارطة طريق مدعومة بالبيانات لتطوير المنتج في طرابلس وعين زارة.</p>
+          </article>
+          <article class="card reveal">
+            <h3>تصميم مواقع وتطبيقات</h3>
+            <p>واجهات متجاوبة سريعة مع هوية بصرية تتماشى مع السوق الليبية.</p>
+          </article>
+          <article class="card reveal">
+            <h3>دمج الذكاء الاصطناعي</h3>
+            <p>تخصيص المحتوى، توصيات ذكية، وأتمتة عمليات لخدمة المستخدم.</p>
+          </article>
+          <article class="card reveal">
+            <h3>كورس CS50 وإرشاد</h3>
+            <p>مرافقة تعليمية لفريقك مع تطبيق عملي على مشاريع واقعية.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="reveal">
+        <div class="section-title">
+          <h2>تواصل</h2>
+          <p>جاهز لبدء تجربة فاخرة؟ دعنا نحول الرؤية إلى واقع ملموس.</p>
+        </div>
+        <div class="contact-panel">
+          <div class="contact-block">
+            <h4>قنوات التواصل</h4>
+            <p>احجز جلسة استشارية لنرسم خارطة إطلاق مشروعك القادم.</p>
+            <p class="highlight">متواجد يوميا ما عدا الجمعة من 12 صباحا إلى 12 مساء.</p>
+            <p>الموقع: طرابلس - عين زارة <img class="flag" src="assets/media/libya-flag.svg" alt="علم ليبيا" /></p>
+            <div class="cta" style="margin-top: 10px;">
+              <a class="button button-primary button-glow interactive" href="mailto:elseadyosef56@gmail.com" data-interactive data-feedback="فتح البريد">
+                elseadyosef56@gmail.com
+              </a>
+              <a class="button button-secondary interactive" href="https://wa.me/0915166502" data-interactive data-feedback="فتح واتس اب">
+                واتس اب: 0915166502
+              </a>
+            </div>
+          </div>
+          <div class="contact-block">
+            <h4>خدمات سريعة</h4>
+            <ul class="list">
+              <li>استشارات وتحليل احتياجات</li>
+              <li>تصميم مواقع وتطبيقات</li>
+              <li>دمج الذكاء الاصطناعي</li>
+              <li>إرشاد CS50 وفِرق التطوير</li>
+            </ul>
+            <div class="cta" style="margin-top: 10px;">
+              <a class="button button-ghost interactive" href="mawaeidna.html" data-interactive data-feedback="عرض المواعيد الرسمية">
+                مواعيدنا
+              </a>
+              <a class="button button-primary button-glow interactive" href="tel:0915166502" data-interactive data-feedback="بدء مكالمة">
+                اتصال مباشر 0915166502
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="scroll-cta" id="scroll-cta">
+    <a class="button button-primary interactive" href="#contact" data-interactive data-feedback="نقل إلى التواصل الفاخر">
+      احجز جلسة الآن
+    </a>
+    <a class="button button-secondary interactive" href="mawaeidna.html" data-interactive data-feedback="عرض المواعيد الرسمية">
+      مواعيدنا
+    </a>
+  </div>
+
+  <div class="modal" id="about-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <button class="modal-close" type="button" data-modal-close aria-label="اغلاق">×</button>
+      <h2 id="about-title">نبذة عني</h2>
+      <p>
+        أنا YosefTST، أعمل على بناء تجارب رقمية فاخرة تجمع بين التصميم عالي الذوق
+        والهندسة التقنية المتينة. هدفي صنع منتجات تُحدث تأثيرا واضحا وتترك بصمة طويلة.
+      </p>
+      <div class="modal-grid">
+        <div class="card">
+          <h3>تركيز استراتيجي</h3>
+          <p>تحويل المتطلبات إلى خارطة واضحة قابلة للتنفيذ والتوسع.</p>
+        </div>
+        <div class="card">
+          <h3>تصميم تفاعلي</h3>
+          <p>تفاصيل بصرية دقيقة مع حركة محسوبة تحفز المستخدم على الاستكشاف.</p>
+        </div>
+        <div class="card">
+          <h3>تقنية قوية</h3>
+          <p>اختبارات أداء وتكاملات احترافية لضمان جاهزية المنتج.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2024 YosefTST. جميع الحقوق محفوظة.</footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YosefTST | مقالات تقنية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600;700&family=Tajawal:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <img class="brand-logo" src="assets/media/yoseftst-logo.svg" alt="شعار YosefTST" />
+        <span class="brand-name">YosefTST</span>
+        <img class="flag" src="assets/media/libya-flag.svg" alt="علم ليبيا" />
+        <img class="brand-avatar" src="assets/media/profile-official.jpg" alt="الهوية الرسمية" onerror="this.style.display='none';" />
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">نبذة</a>
+        <a href="articles.html">مقالات</a>
+        <a href="projects.html">مشاريع</a>
+        <a href="tech.html">المختبر</a>
+        <a href="library.html">المكتبة</a>
+        <a href="ai-news.html">أخبار تقنية</a>
+        <a href="cs50.html">كورس CS50</a>
+        <a href="mawaeidna.html">مواعيدنا</a>
+        <a href="index.html#contact">تواصل</a>
+      </nav>
+      <a class="button button-primary button-small button-glow interactive" href="index.html#contact" data-interactive data-feedback="استشارة عاجلة">
+        استشارة عاجلة
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="articles-hero">
+        <div class="hero-content reveal">
+          <span class="eyebrow">مقالات وتحليل تقني</span>
+          <h1>قراءات عميقة حول الذكاء الاصطناعي، أمن المعلومات، والبنى السحابية.</h1>
+          <p>ملاحظات قوية وأدوات عملية لمشاريع ليبيا، مع رؤية تنفيذية قابلة للتطبيق.</p>
+          <div class="cta">
+            <a class="button button-primary interactive" href="#articles" data-interactive data-feedback="عرض المقالات">
+              استعرض المقالات
+            </a>
+            <a class="button button-secondary interactive" href="tech.html" data-interactive data-feedback="الانتقال للمختبر">
+              المختبر التقني
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <img
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80"
+            alt="مقالات تقنية"
+            loading="lazy"
+          />
+          <div class="mini-card">
+            <span>تحليل معماري</span>
+            <strong class="highlight">خطوات عملية</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="articles" class="reveal">
+        <div class="section-title">
+          <h2>مقالات وتحليلات</h2>
+          <p>أفكار قابلة للتنفيذ مع روابط لأدوات قوية وتقارير جاهزة.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <h3>أمن البيانات في بيئات هجينة</h3>
+            <p>طبقات تشفير، إدارة مفاتيح، وخطط استجابة حوادث مخصصة لليبيا.</p>
+            <ul class="list">
+              <li>Zero Trust</li>
+              <li>WAF + DDoS Shield</li>
+              <li>Runbooks للحوادث</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>أتمتة الذكاء الاصطناعي</h3>
+            <p>نماذج توصية، تحليل سلوك، وتخصيص محتوى مبني على البيانات.</p>
+            <ul class="list">
+              <li>LLM + Vector Index</li>
+              <li>Event Tracking</li>
+              <li>Personalization</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>سرعة الويب في الأسواق المحلية</h3>
+            <p>تحسين Core Web Vitals، توزيع حمل، وCDN للمحتوى المحلي.</p>
+            <ul class="list">
+              <li>Edge Caching</li>
+              <li>Image Optimization</li>
+              <li>Performance Budgets</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="scroll-cta" id="scroll-cta">
+    <a class="button button-primary interactive" href="index.html#contact" data-interactive data-feedback="العودة للتواصل">
+      تواصل الآن
+    </a>
+  </div>
+
+  <footer>© 2024 YosefTST. جميع الحقوق محفوظة.</footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

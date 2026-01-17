@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YosefTST | مختبر التقنية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600;700&family=Tajawal:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <img class="brand-logo" src="assets/media/yoseftst-logo.svg" alt="شعار YosefTST" />
+        <span class="brand-name">YosefTST</span>
+        <img class="flag" src="assets/media/libya-flag.svg" alt="علم ليبيا" />
+        <img class="brand-avatar" src="assets/media/profile-official.jpg" alt="الهوية الرسمية" onerror="this.style.display='none';" />
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">نبذة</a>
+        <a href="articles.html">مقالات</a>
+        <a href="projects.html">مشاريع</a>
+        <a href="tech.html">المختبر</a>
+        <a href="library.html">المكتبة</a>
+        <a href="ai-news.html">أخبار تقنية</a>
+        <a href="cs50.html">كورس CS50</a>
+        <a href="mawaeidna.html">مواعيدنا</a>
+        <a href="index.html#contact">تواصل</a>
+      </nav>
+      <a
+        class="button button-primary button-small button-glow interactive"
+        href="index.html#contact"
+        data-interactive
+        data-feedback="تواصل معنا مباشرة"
+      >
+        استشارة عاجلة
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="lab">
+        <div class="hero-content reveal">
+          <span class="eyebrow">مختبر YosefTST</span>
+          <h1>منطقة تقنية تفاعلية تجمع بين الأداء العالي واللمسة الفاخرة.</h1>
+          <p>
+            هنا تجد طبقات التقنية التي أستخدمها لبناء منتجات رقمية مستقرة، مع صور
+            ومخططات تشرح العمق الهندسي لكل مرحلة.
+          </p>
+          <div class="cta">
+            <a class="button button-primary interactive" href="index.html" data-interactive data-feedback="عودة سريعة للرئيسية">
+              عودة للرئيسية
+            </a>
+            <a class="button button-secondary interactive" href="about.html" data-interactive data-feedback="الانتقال للنبذة الفاخرة">
+              تعرف علي
+            </a>
+            <a class="button button-ghost interactive" href="info.html" data-interactive data-feedback="عرض معلومات تقنية متقدمة">
+              معلومات تقنية
+            </a>
+            <a class="button button-secondary interactive" href="mawaeidna.html" data-interactive data-feedback="عرض مواعيد YosefTST">
+              مواعيدنا
+            </a>
+          </div>
+          <div class="interaction-feedback" id="interaction-feedback">تحكم تقني لحظي مع تجربة تفاعلية</div>
+        </div>
+        <div class="hero-visual reveal">
+          <img
+            src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80"
+            alt="خوادم وتقنيات حديثة"
+            loading="lazy"
+          />
+          <div class="mini-card">
+            <span>تحديثات سريعة</span>
+            <strong class="highlight">بنية قابلة للتوسع</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="reveal">
+        <div class="section-title">
+          <h2>المكونات التقنية</h2>
+          <p>اختر الفئة لاستكشاف تفاصيل المنظومة بشكل تفاعلي.</p>
+        </div>
+        <div class="filter-bar">
+          <button class="filter-button is-active" data-filter="all">الكل</button>
+          <button class="filter-button" data-filter="frontend">واجهات</button>
+          <button class="filter-button" data-filter="backend">خلفية</button>
+          <button class="filter-button" data-filter="cloud">سحابة</button>
+          <button class="filter-button" data-filter="data">بيانات</button>
+        </div>
+        <div class="card-grid">
+          <article class="card tech-card reveal" data-category="frontend">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1200&q=80"
+              alt="واجهات تفاعلية"
+              loading="lazy"
+            />
+            <h3>واجهات فاخرة</h3>
+            <p>تصميم مكونات قابلة للتوسع مع حركات دقيقة تؤكد جودة التجربة.</p>
+          </article>
+          <article class="card tech-card reveal" data-category="frontend data">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+              alt="لوحات تحكم"
+              loading="lazy"
+            />
+            <h3>لوحات تحكم حية</h3>
+            <p>مؤشرات أداء مرئية مع تحليل لحظي لتفاعل المستخدم.</p>
+          </article>
+          <article class="card tech-card reveal" data-category="backend">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+              alt="خدمات خلفية"
+              loading="lazy"
+            />
+            <h3>خدمات خلفية قوية</h3>
+            <p>هندسة موثوقة تعتمد على معايير أمان وأتمتة متقدمة.</p>
+          </article>
+          <article class="card tech-card reveal" data-category="cloud">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80"
+              alt="تشغيل سحابي"
+              loading="lazy"
+            />
+            <h3>تشغيل سحابي</h3>
+            <p>إعدادات توزيع ذكية مع مراقبة مستمرة للأداء.</p>
+          </article>
+          <article class="card tech-card reveal" data-category="data">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80"
+              alt="تحليلات البيانات"
+              loading="lazy"
+            />
+            <h3>تحليلات سلوكية</h3>
+            <p>رسم خرائط التفاعل وتحسين المسار بناء على البيانات.</p>
+          </article>
+          <article class="card tech-card reveal" data-category="backend cloud">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80"
+              alt="تكاملات"
+              loading="lazy"
+            />
+            <h3>تكاملات مرنة</h3>
+            <p>دمج واجهات برمجية وأنظمة طرف ثالث بسلاسة.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="reveal">
+        <div class="section-title">
+          <h2>مؤشرات الأداء</h2>
+          <p>أرقام توضح المستوى التقني الذي يتم تطبيقه في كل مشروع.</p>
+        </div>
+        <div class="progress-list">
+          <div>
+            <span class="highlight">تحسين سرعة التحميل</span>
+            <div class="progress-bar"><span style="width: 92%;"></span></div>
+          </div>
+          <div>
+            <span class="highlight">استقرار الواجهة</span>
+            <div class="progress-bar"><span style="width: 88%;"></span></div>
+          </div>
+          <div>
+            <span class="highlight">تجربة المستخدم</span>
+            <div class="progress-bar"><span style="width: 95%;"></span></div>
+          </div>
+          <div>
+            <span class="highlight">جاهزية التوسع</span>
+            <div class="progress-bar"><span style="width: 90%;"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reveal">
+        <div class="section-title">
+          <h2>طبقات عميقة</h2>
+          <p>صور ومعلومات توضّح تفاصيل البنية التقنية التي ترفع الأداء.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card reveal">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+              alt="عمليات النظام"
+              loading="lazy"
+            />
+            <h3>تشغيل ذكي</h3>
+            <p>مراقبة لحظية، تنبيهات استباقية، ولوحات تحكم متصلة بفريق العمل.</p>
+          </article>
+          <article class="card reveal">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+              alt="حماية متقدمة"
+              loading="lazy"
+            />
+            <h3>أمان متقدم</h3>
+            <p>سياسات حماية متعددة وإدارة صلاحيات دقيقة من أول تسجيل دخول.</p>
+          </article>
+          <article class="card reveal">
+            <img
+              class="card-media"
+              src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80"
+              alt="ذكاء اصطناعي"
+              loading="lazy"
+            />
+            <h3>ذكاء سياقي</h3>
+            <p>محركات توصية وتنبؤات دقيقة تصنع تجربة شخصية فائقة الجودة.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="reveal">
+        <div class="section-title">
+          <h2>صور من المختبر</h2>
+          <p>مشاهد بصرية تظهر طبقات التصميم والتقنية.</p>
+        </div>
+        <div class="gallery">
+          <div class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+              alt="لوحة تفاعلية تقنية"
+              loading="lazy"
+              data-visual="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="لوحة بيانات حية"
+              data-visual-desc="طبقات بيانات وتفاعلات لحظية تظهر قوة المختبر التقني."
+            />
+            <h3>واجهة بيانات حيّة</h3>
+            <p>عرض مؤشرات الأداء بطريقة جذابة وسهلة القراءة.</p>
+          </div>
+          <div class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+              alt="هندسة برمجية متقدمة"
+              loading="lazy"
+              data-visual="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="طبقات هندسية"
+              data-visual-desc="عرض بصري لطبقات الخدمات والمكونات الجاهزة للتوسع."
+            />
+            <h3>طبقات تقنية مترابطة</h3>
+            <p>اتساق بين التصميم والعمليات الخلفية لمنتج قوي.</p>
+          </div>
+          <div class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80"
+              alt="فريق عمليات تقنية"
+              loading="lazy"
+              data-visual="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="عمليات متقدمة"
+              data-visual-desc="فريق SRE يعمل في بيئة عالية الأداء لضمان استمرارية الخدمة."
+            />
+            <h3>عمليات سحابية</h3>
+            <p>تشغيل مرن يضمن استمرارية الخدمة على مدار الساعة.</p>
+          </div>
+          <div class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1200&q=80"
+              alt="بيئة تطوير حديثة"
+              loading="lazy"
+              data-visual="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1600&q=90"
+              data-visual-title="مختبر تطوير"
+              data-visual-desc="بيئة تطوير داخل كمبيوتر مخصصة لمشاريع عين زارة."
+            />
+            <h3>مختبر تطوير متكامل</h3>
+            <p>مشاهد حقيقية توضح العمق التقني والتنفيذ الاحترافي.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="reveal" id="contact">
+        <div class="section-title">
+          <h2>جاهز لتجربة فاخرة؟</h2>
+          <p>دعنا نحول فكرتك إلى منتج متكامل تقنيا وبصريا.</p>
+        </div>
+        <div class="card contact-card">
+          <p>اختر موعدك وسنبدأ رحلة التصميم والتحويل الرقمي.</p>
+          <p class="highlight">متواجد يوميا ما عدا الجمعة من 12 صباحا إلى 12 مساء.</p>
+          <p>الموقع: طرابلس - عين زارة <img class="flag" src="assets/media/libya-flag.svg" alt="علم ليبيا" /></p>
+          <a href="mailto:elseadyosef56@gmail.com">elseadyosef56@gmail.com</a>
+          <a href="https://wa.me/0915166502">واتس اب: 0915166502</a>
+          <a href="tel:0915166502">0915166502</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="scroll-cta" id="scroll-cta">
+    <a class="button button-primary interactive" href="ai-news.html" data-interactive data-feedback="قراءة خبر الذكاء الاصطناعي">
+      أخبار التقنية
+    </a>
+    <a class="button button-secondary interactive" href="#contact" data-interactive data-feedback="الانتقال للتواصل">
+      تواصل سريع
+    </a>
+  </div>
+
+  <footer>© 2024 YosefTST. جميع الحقوق محفوظة.</footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
